@@ -1,6 +1,19 @@
 # Linux Compendium
 
-Deutschsprachiges Linux-Handbuch mit 50 Distributionsprofilen, Installations- und USB-Anleitungen, Befehlsreferenz sowie interaktiver Suche und Vergleich. Die Academy, der Distributionsfinder, der Stammbaum und der Terminal-Simulator laufen lokal im Browser.
+Interaktives Linux-Handbuch mit 50 Distributionsprofilen, einer Befehlsbibliothek, Installationsanleitungen und Übungen. Die Website läuft statisch. Suche, Terminal und Lernfortschritt funktionieren im Browser.
+
+## Funktionen
+
+| Bereich | Was du dort tun kannst |
+| --- | --- |
+| Distributionen | Profile nach Familie und Niveau filtern, bis zu drei aus dem Verzeichnis vergleichen oder mit Distro Roulette ein aktives Projekt entdecken. |
+| Distribution Finder | Drei begründete Empfehlungen anhand von Hardware, Erfahrung, Desktop und Einsatzgebiet erhalten. |
+| Terminal Playground | Befehle in einem virtuellen Dateisystem üben. Verlauf, Tab-Vervollständigung, Farbschemata und Aufgaben stehen direkt im Browser zur Verfügung. |
+| Linux Academy und Learning Roadmap | Lektionen und Quiz bearbeiten und zehn Lernbereiche als erledigt markieren. |
+| Linux History | Historische Ereignisse mit Quellen erkunden und im Stammbaum Distributionsbeziehungen nachvollziehen. |
+| Befehlsbibliothek | Befehle nachschlagen und kopieren. Auf der Startseite wechselt der vorgestellte Befehl mit dem lokalen Kalenderdatum. |
+| Command Palette | Mit **Strg+K** oder **Cmd+K** öffnen, mit Pfeiltasten auswählen und mit **Enter** öffnen. Die Suche toleriert einzelne Tippfehler und vertauschte Nachbarbuchstaben in Titelwörtern. |
+| My Library | Favoriten, Verlauf, Lernfortschritt und abschaltbare Achievements lokal speichern. |
 
 ## Unter Linux starten
 
@@ -33,6 +46,7 @@ Der Produktionsbuild benötigt einen statischen Webserver. Suche, Favoriten, Ver
 | `src/styles.css` | Layout, Farben und Komponentenstile |
 | `public/media/` | Mitgelieferte Logos und Screenshots |
 | `scripts/` | Build, statische Einstiegspunkte, QS und Linkprüfung |
+| `.github/workflows/checks.yml` | Tests und Build für Beiträge |
 | `.github/workflows/pages.yml` | Build und Deployment für GitHub Pages |
 
 ## Abhängigkeiten
@@ -41,9 +55,11 @@ React und React DOM rendern die Oberfläche. React Router übernimmt die Navigat
 
 ## GitHub Pages
 
-1. Lade den Inhalt des Projektordners in ein GitHub-Repository mit Branch `main`. Die versteckten Dateien und Verzeichnisse gehören dazu.
-2. Wähle im Repository unter **Settings → Pages → Build and deployment** die Quelle **GitHub Actions**.
-3. Starte den Workflow **GitHub Pages** unter **Actions** oder pushe nach `main`. Der Workflow liest den Veröffentlichungsunterpfad von GitHub und lädt `dist/` hoch.
+1. Wähle unter [Settings → Pages](https://github.com/cornyy3333/linux-compendium/settings/pages) bei **Build and deployment → Source** die Option **GitHub Actions**.
+2. Starte den Workflow **GitHub Pages** unter **Actions** oder pushe nach `main`. Der Workflow verwendet den Veröffentlichungsunterpfad aus GitHub Pages und lädt `dist/` hoch.
+3. Die URL steht nach erfolgreichem Deployment im Workflow-Lauf und in den Pages-Einstellungen.
+
+Der Workflow **Checks** testet und baut das Projekt auch bei deaktiviertem Pages. Änderungen an `main` und Pull Requests lösen ihn aus.
 
 Für einen manuellen Build unter einem Unterpfad, etwa auf einem eigenen Webserver:
 
@@ -61,11 +77,3 @@ Bildquellen, Lizenzen und Bearbeitungshinweise stehen in `src/data/media.ts` und
 Bitte belege Änderungen an Distributionsprofilen oder Befehlen mit den offiziellen Projektquellen und führe vor einem Pull Request die Tests und den Build aus. Prüfe die im [Aufgabenprotokoll](AUFGABEN.md) dokumentierten Grenzen des Inhaltsaudits.
 
 Für den Projektcode ist vor einer Open-Source-Veröffentlichung noch eine Lizenz durch den Rechteinhaber festzulegen.
-
-## Interactive features
-
-- The **Distribution Finder** includes desktop preference in its ranked recommendations. Select profiles in the distribution directory to open a shared comparison, or use **Distro Roulette** to discover an active project.
-- The **Terminal Playground** supports command history, Tab completion, three color schemes and optional exercises. Its parser and virtual filesystem run in the browser, and every simulated session starts fresh.
-- **Command of the Day** rotates using the browser’s local calendar date. Use **Ctrl+K** or **Cmd+K** to open the command palette and select a result with the arrow keys and Enter. Search accepts single-character typos and adjacent transpositions in title words.
-- The **Learning Roadmap** links existing Academy chapters and command references. **Linux History** links each event to its source and connects to the existing interactive distribution family tree.
-- **My Library** shows bookmarks, recently opened pages, Academy scores and roadmap progress. Its achievement switch controls local activity recording. The browser stores progress and preferences locally using the existing storage key plus a terminal color preference. The site sends no activity data to a server.
