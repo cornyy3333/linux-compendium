@@ -1,8 +1,13 @@
 # Linux Compendium
 
+[![Tests und Build](https://github.com/cornyy3333/linux-compendium/actions/workflows/checks.yml/badge.svg)](https://github.com/cornyy3333/linux-compendium/actions/workflows/checks.yml)
+[![GitHub Pages](https://github.com/cornyy3333/linux-compendium/actions/workflows/pages.yml/badge.svg)](https://github.com/cornyy3333/linux-compendium/actions/workflows/pages.yml)
+
 Interaktives Linux-Handbuch mit 50 Distributionsprofilen, einer Befehlsbibliothek, Installationsanleitungen und Übungen. Die Website läuft statisch. Suche, Terminal und Lernfortschritt funktionieren im Browser.
 
-[Website öffnen](https://cornyy3333.github.io/linux-compendium/)
+**[Website öffnen](https://cornyy3333.github.io/linux-compendium/)** · [Distributionen](https://cornyy3333.github.io/linux-compendium/distributionen/) · [Terminal Playground](https://cornyy3333.github.io/linux-compendium/terminal/) · [Learning Roadmap](https://cornyy3333.github.io/linux-compendium/roadmap/)
+
+[![Startseite des Linux Compendium mit Navigation, Themenübersicht und Command of the Day](docs/screenshots/overview.webp)](https://cornyy3333.github.io/linux-compendium/)
 
 ## Funktionen
 
@@ -16,6 +21,13 @@ Interaktives Linux-Handbuch mit 50 Distributionsprofilen, einer Befehlsbibliothe
 | Befehlsbibliothek | Befehle nachschlagen und kopieren. Auf der Startseite wechselt der vorgestellte Befehl mit dem lokalen Kalenderdatum. |
 | Command Palette | Mit **Strg+K** oder **Cmd+K** öffnen, mit Pfeiltasten auswählen und mit **Enter** öffnen. Die Suche toleriert einzelne Tippfehler und vertauschte Nachbarbuchstaben in Titelwörtern. |
 | My Library | Favoriten, Verlauf, Lernfortschritt und abschaltbare Achievements lokal speichern. |
+
+## Einblicke
+
+| Distributionsverzeichnis | Terminal Playground |
+| --- | --- |
+| [![Distributionsverzeichnis mit Filtern, Distro Roulette und Vergleichsauswahl](docs/screenshots/distributions.webp)](docs/screenshots/distributions.webp) | [![Terminal Playground mit fastfetch-Ausgabe und Übungsaufgaben](docs/screenshots/terminal.webp)](docs/screenshots/terminal.webp) |
+| [Distributionen entdecken](https://cornyy3333.github.io/linux-compendium/distributionen/) | [Befehle ausprobieren](https://cornyy3333.github.io/linux-compendium/terminal/) |
 
 ## Unter Linux starten
 
