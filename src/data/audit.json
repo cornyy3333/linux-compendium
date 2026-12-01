@@ -1,0 +1,2310 @@
+{
+  "http://tinycorelinux.net/": {
+    "code": 200,
+    "final": "http://tinycorelinux.net/"
+  },
+  "http://tinycorelinux.net/book.html": {
+    "code": 200,
+    "final": "http://tinycorelinux.net/book.html"
+  },
+  "http://tinycorelinux.net/downloads.html": {
+    "code": 200,
+    "final": "http://tinycorelinux.net/downloads.html"
+  },
+  "https://access.redhat.com/support/policy/updates/errata": {
+    "code": 200,
+    "final": "https://access.redhat.com/support/policy/updates/errata"
+  },
+  "https://aeondesktop.github.io/": {
+    "code": 200,
+    "final": "https://aeondesktop.github.io/"
+  },
+  "https://aeondesktop.org/download": {
+    "code": 200,
+    "final": "https://mirror.umd.edu/opensuse/tumbleweed/appliances/Aeon-Installer.x86_64.raw.xz"
+  },
+  "https://almalinux.org/": {
+    "code": 200,
+    "final": "https://almalinux.org/"
+  },
+  "https://almalinux.org/blog/": {
+    "code": 200,
+    "final": "https://almalinux.org/blog/"
+  },
+  "https://almalinux.org/get-almalinux/": {
+    "code": 200,
+    "final": "https://almalinux.org/get-almalinux/"
+  },
+  "https://alpinelinux.org/": {
+    "code": 200,
+    "final": "https://alpinelinux.org/"
+  },
+  "https://alpinelinux.org/downloads/": {
+    "code": 200,
+    "final": "https://alpinelinux.org/downloads/"
+  },
+  "https://alpinelinux.org/releases/": {
+    "code": 200,
+    "final": "https://alpinelinux.org/releases/"
+  },
+  "https://antixlinux.com/": {
+    "code": 200,
+    "final": "https://antixlinux.com/"
+  },
+  "https://antixlinux.com/download/": {
+    "code": 200,
+    "final": "https://antixlinux.com/download/"
+  },
+  "https://archive.neon.kde.org/release/dists/noble/": {
+    "code": 200,
+    "final": "https://archive.neon.kde.org/release/dists/noble/"
+  },
+  "https://archlinux.org/": {
+    "code": 200,
+    "final": "https://archlinux.org/"
+  },
+  "https://archlinux.org/download/": {
+    "code": 200,
+    "final": "https://archlinux.org/download/"
+  },
+  "https://archlinux.org/news/": {
+    "code": 200,
+    "final": "https://archlinux.org/news/"
+  },
+  "https://artixlinux.org/": {
+    "code": 200,
+    "final": "https://artixlinux.org/"
+  },
+  "https://artixlinux.org/download.php": {
+    "code": 200,
+    "final": "https://artixlinux.org/download.php"
+  },
+  "https://artixlinux.org/news.php": {
+    "code": 200,
+    "final": "https://artixlinux.org/news.php"
+  },
+  "https://awesomewm.org/": {
+    "code": 200,
+    "final": "https://awesomewm.org/"
+  },
+  "https://awesomewm.org/doc/api/": {
+    "code": 200,
+    "final": "https://awesomewm.org/doc/api/"
+  },
+  "https://bazzite.gg/": {
+    "code": 200,
+    "final": "https://bazzite.gg/"
+  },
+  "https://bazzite.gg/#image-builder": {
+    "code": 200,
+    "final": "https://bazzite.gg/#image-builder"
+  },
+  "https://bind9.readthedocs.io/en/stable/manpages.html#dig-dns-lookup-utility": {
+    "code": 200,
+    "final": "https://bind9.readthedocs.io/en/stable/manpages.html#dig-dns-lookup-utility"
+  },
+  "https://blackarch.org/": {
+    "code": 200,
+    "final": "https://www.blackarch.org/"
+  },
+  "https://blog.elementary.io/": {
+    "code": 200,
+    "final": "https://blog.elementary.io/"
+  },
+  "https://blog.zorin.com/": {
+    "code": 200,
+    "final": "https://blog.zorin.com/"
+  },
+  "https://blogs.oracle.com/linux/": {
+    "code": 200,
+    "final": "https://blogs.oracle.com/linux/"
+  },
+  "https://btrfs.readthedocs.io/en/latest/": {
+    "code": 200,
+    "final": "https://btrfs.readthedocs.io/en/latest/"
+  },
+  "https://btrfs.readthedocs.io/en/latest/btrfs-filesystem.html": {
+    "code": 200,
+    "final": "https://btrfs.readthedocs.io/en/latest/btrfs-filesystem.html"
+  },
+  "https://buddiesofbudgie.org/": {
+    "code": 200,
+    "final": "https://buddiesofbudgie.org/"
+  },
+  "https://cachyos.org/": {
+    "code": 200,
+    "final": "https://cachyos.org/"
+  },
+  "https://cachyos.org/blog/": {
+    "code": 200,
+    "final": "https://cachyos.org/blog/"
+  },
+  "https://cachyos.org/download/": {
+    "code": 200,
+    "final": "https://cachyos.org/download/"
+  },
+  "https://cdimage.ubuntu.com/lubuntu/releases/": {
+    "code": 200,
+    "final": "https://cdimage.ubuntu.com/lubuntu/releases/"
+  },
+  "https://cmake.org/cmake/help/latest/manual/cmake.1.html": {
+    "code": 200,
+    "final": "https://cmake.org/cmake/help/latest/manual/cmake.1.html"
+  },
+  "https://commons.wikimedia.org/wiki/File:07_Multitasking_Demo.jpg": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:07_Multitasking_Demo.jpg"
+  },
+  "https://commons.wikimedia.org/wiki/File:2010-04-24-133031_1280x800_scrot.png": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:2010-04-24-133031_1280x800_scrot.png"
+  },
+  "https://commons.wikimedia.org/wiki/File:AlmaLinux_10.0_desktop_with_GNOME_47.png": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:AlmaLinux_10.0_desktop_with_GNOME_47.png"
+  },
+  "https://commons.wikimedia.org/wiki/File:Alpine_Linux_Xfce_-_English.png": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:Alpine_Linux_Xfce_-_English.png"
+  },
+  "https://commons.wikimedia.org/wiki/File:AntiX_logo.png": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:AntiX_logo.png"
+  },
+  "https://commons.wikimedia.org/wiki/File:Arch_Linux_logo_with_light_text.svg": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:Arch_Linux_logo_with_light_text.svg"
+  },
+  "https://commons.wikimedia.org/wiki/File:Arch_Linux_screenshot%2C_12.06.2024.png": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:Arch_Linux_screenshot%2C_12.06.2024.png"
+  },
+  "https://commons.wikimedia.org/wiki/File:ArcoLinux_24.10.02_Pro_default_desktop_-_English.png": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:ArcoLinux_24.10.02_Pro_default_desktop_-_English.png"
+  },
+  "https://commons.wikimedia.org/wiki/File:Arcolinux.svg": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:Arcolinux.svg"
+  },
+  "https://commons.wikimedia.org/wiki/File:ArtixLogo.svg": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:ArtixLogo.svg"
+  },
+  "https://commons.wikimedia.org/wiki/File:Artix_Linux_screenshot_2024.12.07.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Artix_Linux_screenshot_2024.12.07.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Awesome_screenshot.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Awesome_screenshot.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Banner_logo_Puppy.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Banner_logo_Puppy.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Bazzite_42_GNOME_default_desktop_-_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Bazzite_42_GNOME_default_desktop_-_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Bazzite_logo_with_light_text.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Bazzite_logo_with_light_text.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:BlackArch_Linux_2020.12.01_screenshot.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:BlackArch_Linux_2020.12.01_screenshot.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Bodhi_Linux_7.0.0_Standard_default_desktop_-_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Bodhi_Linux_7.0.0_Standard_default_desktop_-_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Bodhi_Linux_Logo.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Bodhi_Linux_Logo.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:CachyOS_2024.03.16_KDE_welcome_-_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:CachyOS_2024.03.16_KDE_welcome_-_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:CachyOS_Logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:CachyOS_Logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Debian-OpenLogo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Debian-OpenLogo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Debian_13_%28Trixie%29_screenshot_-_using_GNOME_desktop.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Debian_13_%28Trixie%29_screenshot_-_using_GNOME_desktop.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Deepin_23.webp": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Deepin_23.webp",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Deepin_logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Deepin_logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Desktop_Nobara.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Desktop_Nobara.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:ElementaryOS8.0-Desktop.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:ElementaryOS8.0-Desktop.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Elementary_OS_logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Elementary_OS_logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:EndeavourOS_Logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:EndeavourOS_Logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:EndeavourOS_Titan_2026.03.06.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:EndeavourOS_Titan_2026.03.06.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Fedora_44_Workstation.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Fedora_44_Workstation.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Fedora_icon_%282021%29.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Fedora_icon_%282021%29.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:GNOME_48.0_on_GNOME_OS.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:GNOME_48.0_on_GNOME_OS.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Garuda-purple.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Garuda-purple.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Garuda_Linux_Dr460nized%2C_Bird_of_Prey.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Garuda_Linux_Dr460nized%2C_Bird_of_Prey.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Gentoo_Linux_logo_matte.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Gentoo_Linux_logo_matte.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Gentoo_Live_GUI_USB_running_KDE.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Gentoo_Live_GUI_USB_running_KDE.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Hyprland_screen.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Hyprland_screen.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:I3_window_manager_screenshot.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:I3_window_manager_screenshot.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:KDE_Plasma_5.23_on_Steam_Deck_Desktop_screenshot.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:KDE_Plasma_5.23_on_Steam_Deck_Desktop_screenshot.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:KDE_Plasma_6.4.5_Dark.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:KDE_Plasma_6.4.5_Dark.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:KDE_Plasma_6_screenshot_%28openSUSE_dark_mode%29.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:KDE_Plasma_6_screenshot_%28openSUSE_dark_mode%29.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:KDE_neon_6_Breeze_Desktop_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:KDE_neon_6_Breeze_Desktop_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Kali-dragon-icon.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Kali-dragon-icon.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Kali-screenshot-20221021.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Kali-screenshot-20221021.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Kubuntu_2024_Logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Kubuntu_2024_Logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Kubuntu_26.04_LTS_default_desktop_-_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Kubuntu_26.04_LTS_default_desktop_-_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:LXQt_2.0.0_Ambiance_screenshot.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:LXQt_2.0.0_Ambiance_screenshot.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:LinuxMint22-Wilma-English-CustomDesktop.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:LinuxMint22-Wilma-English-CustomDesktop.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:LinuxMint22-Wilma-English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:LinuxMint22-Wilma-English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Linux_Lite_Simple_Fast_Free_logo.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Linux_Lite_Simple_Fast_Free_logo.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Linux_Lite_desktop-ll64.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Linux_Lite_desktop-ll64.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Logo_of_AlmaLinux.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Logo_of_AlmaLinux.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Lubuntu_26.04_LTS_default_desktop_-_English.jpg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Lubuntu_26.04_LTS_default_desktop_-_English.jpg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Lubuntu_logo_only.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Lubuntu_logo_only.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:MX25_screenshot_23_September_2025.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:MX25_screenshot_23_September_2025.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:MX_LINUX_Logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:MX_LINUX_Logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Manjaro-logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Manjaro-logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Manjaro_Linux_24.0_KDE_Plasma_Desktop_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Manjaro_Linux_24.0_KDE_Plasma_Desktop_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Mate-desktop-1.26.en.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Mate-desktop-1.26.en.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Neon-logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Neon-logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:New_Linux_Mint_logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:New_Linux_Mint_logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:New_Logo_Alpine_Linux.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:New_Logo_Alpine_Linux.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:NixOS_logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:NixOS_logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Nixos-installer.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Nixos-installer.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Nobara_logotype.png": {
+    "code": 200,
+    "final": "https://commons.wikimedia.org/wiki/File:Nobara_logotype.png"
+  },
+  "https://commons.wikimedia.org/wiki/File:OpenSUSE_Leap_16.0_screenshot.webp": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:OpenSUSE_Leap_16.0_screenshot.webp",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:OpenSUSE_Leap_green_logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:OpenSUSE_Leap_green_logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:OpenSUSE_Tumbleweed_green_logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:OpenSUSE_Tumbleweed_green_logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Oracle_Linux_9_screenshot.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Oracle_Linux_9_screenshot.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Oracle_linux_logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Oracle_linux_logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Parrot_OS_Desktop.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Parrot_OS_Desktop.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Parrot_OS_logo%2C_2023.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Parrot_OS_logo%2C_2023.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Pop%21_OS_24.04_LTS_default_desktop_-_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Pop%21_OS_24.04_LTS_default_desktop_-_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Pop%21_OS_Icon.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Pop%21_OS_Icon.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Puppy_Linux_Xenialpup_7.5_CE.jpg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Puppy_Linux_Xenialpup_7.5_CE.jpg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Qubes_OS_Logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Qubes_OS_Logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Qubes_OS_ws_4-1-2.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Qubes_OS_ws_4-1-2.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:RHEL_10.0_showing_GNOME_47%2C_12.22.2024.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:RHEL_10.0_showing_GNOME_47%2C_12.22.2024.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_OS_13_screenshot.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_OS_13_screenshot.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Rocky_Linux_10_Workstation.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Rocky_Linux_10_Workstation.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Rocky_Linux_wordmark.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Rocky_Linux_wordmark.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Slackware-mascot.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Slackware-mascot.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Slackware_15.0_screenshot.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Slackware_15.0_screenshot.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Solus.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Solus.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Solus_Budgie_4.3.jpg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Solus_Budgie_4.3.jpg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:SteamOS_wordmark.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:SteamOS_wordmark.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Sway_1.4_Window_Manager.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Sway_1.4_Window_Manager.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Tails-logo-flat-inverted.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Tails-logo-flat-inverted.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Tails_7.1_Screenshot_2025-10.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Tails_7.1_Screenshot_2025-10.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Tcl_logo.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Tcl_logo.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Tiny_Core_Linux_7.1_screenshot.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Tiny_Core_Linux_7.1_screenshot.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Ubuntu-logo-no-wordmark-2022.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Ubuntu-logo-no-wordmark-2022.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Ubuntu_24.04_LTS_default_desktop_-_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Ubuntu_24.04_LTS_default_desktop_-_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Ubuntu_Budgie_26.04_LTS_default_desktop_-_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Ubuntu_Budgie_26.04_LTS_default_desktop_-_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Ubuntu_Budgie_No_Wordmark.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Ubuntu_Budgie_No_Wordmark.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Ubuntu_MATE_25.10_default_desktop_-_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Ubuntu_MATE_25.10_default_desktop_-_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Ubuntu_MATE_rondel_logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Ubuntu_MATE_rondel_logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Ubuntu_Studio_25.04.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Ubuntu_Studio_25.04.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Ubuntustudio_v3_logo_only.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Ubuntustudio_v3_logo_only.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Void_Linux_20230628_default_desktop_-_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Void_Linux_20230628_default_desktop_-_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Void_Linux_logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Void_Linux_logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:XFCE_4.20.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:XFCE_4.20.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Xubuntu_26.04_LTS_default_desktop_-_English.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Xubuntu_26.04_LTS_default_desktop_-_English.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Xubuntu_logo.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Xubuntu_logo.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Zorin-18-Desktop_Installed.png": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Zorin-18-Desktop_Installed.png",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://commons.wikimedia.org/wiki/File:Zorin_Logomark.svg": {
+    "code": 429,
+    "final": "https://commons.wikimedia.org/wiki/File:Zorin_Logomark.svg",
+    "note": "Automatischer Abruf endete mit HTTP 429."
+  },
+  "https://coreos.github.io/rpm-ostree/administrator-handbook/": {
+    "code": 200,
+    "final": "https://coreos.github.io/rpm-ostree/administrator-handbook/"
+  },
+  "https://curl.se/docs/manpage.html": {
+    "code": 200,
+    "final": "https://curl.se/docs/manpage.html"
+  },
+  "https://developer.valvesoftware.com/wiki/Steam_browser_protocol": {
+    "code": 200,
+    "final": "https://developer.valvesoftware.com/.within.website/?redir=https://developer.valvesoftware.com/wiki/Steam_browser_protocol"
+  },
+  "https://developers.redhat.com/products/rhel/download": {
+    "code": 200,
+    "final": "https://developers.redhat.com/products/rhel/download"
+  },
+  "https://discovery.endeavouros.com/": {
+    "code": 200,
+    "final": "https://discovery.endeavouros.com/"
+  },
+  "https://dnf5.readthedocs.io/en/latest/commands/index.html": {
+    "code": 200,
+    "final": "https://dnf5.readthedocs.io/en/latest/commands/index.html"
+  },
+  "https://doc.opensuse.org/documentation/tumbleweed/": {
+    "code": 200,
+    "final": "https://doc.opensuse.org/documentation/tumbleweed/"
+  },
+  "https://doc.opensuse.org/release-notes/x86_64/openSUSE/Leap/16.1/": {
+    "code": 200,
+    "final": "https://doc.opensuse.org/release-notes/x86_64/openSUSE/Leap/16.1/"
+  },
+  "https://doc.qubes-os.org/en/latest/user/downloading-installing-upgrading/installation-guide.html": {
+    "code": 200,
+    "final": "https://doc.qubes-os.org/en/latest/user/downloading-installing-upgrading/installation-guide.html"
+  },
+  "https://doc.rust-lang.org/cargo/commands/cargo-check.html": {
+    "code": 200,
+    "final": "https://doc.rust-lang.org/cargo/commands/cargo-check.html"
+  },
+  "https://docs.alpinelinux.org/user-handbook/0.1a/Installing/setup_alpine.html": {
+    "code": 200,
+    "final": "https://docs.alpinelinux.org/user-handbook/0.1a/Installing/setup_alpine.html"
+  },
+  "https://docs.alpinelinux.org/user-handbook/0.1a/Working/apk.html": {
+    "code": 200,
+    "final": "https://docs.alpinelinux.org/user-handbook/0.1a/Working/apk.html"
+  },
+  "https://docs.bazzite.gg/General/Installation_Guide/install-guide/": {
+    "code": 200,
+    "final": "https://docs.bazzite.gg/General/Installation_Guide/install-guide/"
+  },
+  "https://docs.buddiesofbudgie.org/": {
+    "code": 200,
+    "final": "https://docs.buddiesofbudgie.org/"
+  },
+  "https://docs.docker.com/engine/": {
+    "code": 200,
+    "final": "https://docs.docker.com/engine/"
+  },
+  "https://docs.docker.com/engine/storage/volumes/": {
+    "code": 200,
+    "final": "https://docs.docker.com/engine/storage/volumes/"
+  },
+  "https://docs.elementary.io/develop/": {
+    "code": 200,
+    "final": "https://docs.elementary.io/develop"
+  },
+  "https://docs.fedoraproject.org/en-US/fedora/latest/": {
+    "code": 200,
+    "final": "https://docs.fedoraproject.org/en-US/fedora/latest/"
+  },
+  "https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/": {
+    "code": 200,
+    "final": "https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/"
+  },
+  "https://docs.fedoraproject.org/en-US/workstation-working-group/third-party-repos/": {
+    "code": 200,
+    "final": "https://docs.fedoraproject.org/en-US/workstation-working-group/third-party-repos/"
+  },
+  "https://docs.flatpak.org/en/latest/basic-concepts.html": {
+    "code": 200,
+    "final": "https://docs.flatpak.org/en/latest/basic-concepts.html"
+  },
+  "https://docs.flatpak.org/en/latest/flatpak-command-reference.html": {
+    "code": 200,
+    "final": "https://docs.flatpak.org/en/latest/flatpak-command-reference.html"
+  },
+  "https://docs.flatpak.org/en/latest/using-flatpak.html": {
+    "code": 200,
+    "final": "https://docs.flatpak.org/en/latest/using-flatpak.html"
+  },
+  "https://docs.kernel.org/": {
+    "code": 200,
+    "final": "https://docs.kernel.org/"
+  },
+  "https://docs.kernel.org/admin-guide/cgroup-v2.html": {
+    "code": 200,
+    "final": "https://docs.kernel.org/admin-guide/cgroup-v2.html"
+  },
+  "https://docs.kernel.org/admin-guide/efi-stub.html": {
+    "code": 200,
+    "final": "https://docs.kernel.org/admin-guide/efi-stub.html"
+  },
+  "https://docs.kernel.org/admin-guide/kernel-parameters.html": {
+    "code": 200,
+    "final": "https://docs.kernel.org/admin-guide/kernel-parameters.html"
+  },
+  "https://docs.kernel.org/admin-guide/pm/sleep-states.html": {
+    "code": 200,
+    "final": "https://docs.kernel.org/admin-guide/pm/sleep-states.html"
+  },
+  "https://docs.kernel.org/filesystems/ext4/index.html": {
+    "code": 200,
+    "final": "https://docs.kernel.org/filesystems/ext4/index.html"
+  },
+  "https://docs.kernel.org/filesystems/ramfs-rootfs-initramfs.html": {
+    "code": 200,
+    "final": "https://docs.kernel.org/filesystems/ramfs-rootfs-initramfs.html"
+  },
+  "https://docs.kernel.org/filesystems/vfs.html": {
+    "code": 200,
+    "final": "https://docs.kernel.org/filesystems/vfs.html"
+  },
+  "https://docs.kernel.org/filesystems/xfs/index.html": {
+    "code": 200,
+    "final": "https://docs.kernel.org/filesystems/xfs/index.html"
+  },
+  "https://docs.kernel.org/process/license-rules.html": {
+    "code": 200,
+    "final": "https://docs.kernel.org/process/license-rules.html"
+  },
+  "https://docs.kernel.org/virt/kvm/index.html": {
+    "code": 200,
+    "final": "https://docs.kernel.org/virt/kvm/index.html"
+  },
+  "https://docs.mesa3d.org/drivers/radv.html": {
+    "code": 200,
+    "final": "https://docs.mesa3d.org/drivers/radv.html"
+  },
+  "https://docs.mesa3d.org/envvars.html": {
+    "code": 200,
+    "final": "https://docs.mesa3d.org/envvars.html"
+  },
+  "https://docs.npmjs.com/cli/v11/commands/npm-pkg": {
+    "code": 200,
+    "final": "https://docs.npmjs.com/cli/v11/commands/npm-pkg/"
+  },
+  "https://docs.npmjs.com/cli/v11/commands/npm-run": {
+    "code": 200,
+    "final": "https://docs.npmjs.com/cli/v11/commands/npm-run/"
+  },
+  "https://docs.nvidia.com/deploy/nvidia-smi/": {
+    "code": 200,
+    "final": "https://docs.nvidia.com/deploy/nvidia-smi/"
+  },
+  "https://docs.oracle.com/en/operating-systems/oracle-linux/": {
+    "code": 200,
+    "final": "https://docs.oracle.com/en/operating-systems/oracle-linux/"
+  },
+  "https://docs.podman.io/en/latest/markdown/podman-run.1.html": {
+    "code": 200,
+    "final": "https://docs.podman.io/en/latest/markdown/podman-run.1.html"
+  },
+  "https://docs.python.org/3/library/compileall.html": {
+    "code": 200,
+    "final": "https://docs.python.org/3/library/compileall.html"
+  },
+  "https://docs.python.org/3/library/json.html": {
+    "code": 200,
+    "final": "https://docs.python.org/3/library/json.html"
+  },
+  "https://docs.python.org/3/library/unittest.html": {
+    "code": 200,
+    "final": "https://docs.python.org/3/library/unittest.html"
+  },
+  "https://docs.python.org/3/library/venv.html": {
+    "code": 200,
+    "final": "https://docs.python.org/3/library/venv.html"
+  },
+  "https://docs.python.org/3/using/cmdline.html": {
+    "code": 200,
+    "final": "https://docs.python.org/3/using/cmdline.html"
+  },
+  "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/": {
+    "code": 200,
+    "final": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10"
+  },
+  "https://docs.rockylinux.org/": {
+    "code": 200,
+    "final": "https://docs.rockylinux.org/"
+  },
+  "https://docs.slackware.com/slackbook:package_management": {
+    "code": 200,
+    "final": "https://docs.slackware.com/slackbook:package_management"
+  },
+  "https://docs.usebottles.com/": {
+    "code": 200,
+    "final": "https://docs.usebottles.com/"
+  },
+  "https://docs.voidlinux.org/config/services/": {
+    "code": 200,
+    "final": "https://docs.voidlinux.org/config/services/"
+  },
+  "https://docs.voidlinux.org/config/services/index.html": {
+    "code": 200,
+    "final": "https://docs.voidlinux.org/config/services/index.html"
+  },
+  "https://docs.voidlinux.org/installation/live-images/guide.html": {
+    "code": 200,
+    "final": "https://docs.voidlinux.org/installation/live-images/guide.html"
+  },
+  "https://docs.voidlinux.org/xbps/index.html": {
+    "code": 200,
+    "final": "https://docs.voidlinux.org/xbps/index.html"
+  },
+  "https://docs.xfce.org/": {
+    "code": 200,
+    "final": "https://docs.xfce.org/"
+  },
+  "https://docs.xfce.org/xfce/xfconf/xfconf-query": {
+    "code": 200,
+    "final": "https://docs.xfce.org/xfce/xfconf/xfconf-query"
+  },
+  "https://docs.xubuntu.org/": {
+    "code": 200,
+    "final": "https://docs.xubuntu.org/"
+  },
+  "https://documentation.suse.com/sle-micro/6.1/html/Micro-transactional-updates/index.html": {
+    "code": 200,
+    "final": "https://documentation.suse.com/sle-micro/6.1/html/Micro-transactional-updates/index.html"
+  },
+  "https://documentation.ubuntu.com/security/": {
+    "code": 200,
+    "final": "https://documentation.ubuntu.com/security/"
+  },
+  "https://download.samba.org/pub/rsync/rsync.1": {
+    "code": 200,
+    "final": "https://download.samba.org/pub/rsync/rsync.1"
+  },
+  "https://download.tuxfamily.org/antix/docs-antiX-23/FAQ/index.html": {
+    "code": 200,
+    "final": "https://download.tuxfamily.org/antix/docs-antiX-23/FAQ/index.html"
+  },
+  "https://e2fsprogs.sourceforge.net/": {
+    "code": 200,
+    "final": "https://e2fsprogs.sourceforge.net/"
+  },
+  "https://elementary.io/": {
+    "code": 200,
+    "final": "https://elementary.io/"
+  },
+  "https://elementary.io/docs/installation": {
+    "code": 200,
+    "final": "https://elementary.io/docs/installation"
+  },
+  "https://endeavouros.com/": {
+    "code": 200,
+    "final": "https://endeavouros.com/"
+  },
+  "https://endeavouros.com/download/": {
+    "code": 200,
+    "final": "https://endeavouros.com/download/"
+  },
+  "https://endeavouros.com/news/": {
+    "code": 200,
+    "final": "https://endeavouros.com/news/"
+  },
+  "https://etcher.balena.io/": {
+    "code": 200,
+    "final": "https://etcher.balena.io/"
+  },
+  "https://fedoraproject.org/workstation/": {
+    "code": 200,
+    "final": "https://fedoraproject.org/workstation/"
+  },
+  "https://fedoraproject.org/workstation/download/": {
+    "code": 200,
+    "final": "https://fedoraproject.org/workstation/download/"
+  },
+  "https://flathub.org/apps/com.valvesoftware.Steam": {
+    "code": 200,
+    "final": "https://flathub.org/en/apps/com.valvesoftware.Steam"
+  },
+  "https://forum.garudalinux.org/c/announcements/16": {
+    "code": 200,
+    "final": "https://forum.garudalinux.org/c/announcements/16"
+  },
+  "https://forum.manjaro.org/c/announcements/11": {
+    "code": 200,
+    "final": "https://forum.manjaro.org/c/announcements/11"
+  },
+  "https://garudalinux.org/": {
+    "code": 200,
+    "final": "https://garudalinux.org/"
+  },
+  "https://garudalinux.org/downloads": {
+    "code": 200,
+    "final": "https://garudalinux.org/downloads"
+  },
+  "https://gcc.gnu.org/onlinedocs/gcc/": {
+    "code": 200,
+    "final": "https://gcc.gnu.org/onlinedocs/gcc/"
+  },
+  "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html": {
+    "code": 200,
+    "final": "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html"
+  },
+  "https://get.opensuse.org/leap/": {
+    "code": 200,
+    "final": "https://get.opensuse.org/leap/"
+  },
+  "https://get.opensuse.org/tumbleweed/": {
+    "code": 200,
+    "final": "https://get.opensuse.org/tumbleweed/"
+  },
+  "https://getsol.us/": {
+    "code": 200,
+    "final": "https://getsol.us/"
+  },
+  "https://getsol.us/blog/": {
+    "code": 200,
+    "final": "https://getsol.us/blog/"
+  },
+  "https://getsol.us/download/": {
+    "code": 200,
+    "final": "https://getsol.us/download/"
+  },
+  "https://git-scm.com/docs": {
+    "code": 200,
+    "final": "https://git-scm.com/docs"
+  },
+  "https://git.kernel.org/pub/scm/libs/libcap/libcap.git/": {
+    "code": 200,
+    "final": "https://git.kernel.org/pub/scm/libs/libcap/libcap.git/"
+  },
+  "https://git.kernel.org/pub/scm/linux/kernel/git/gregkh/usbutils.git/": {
+    "code": 200,
+    "final": "https://git.kernel.org/pub/scm/linux/kernel/git/gregkh/usbutils.git/"
+  },
+  "https://git.kernel.org/pub/scm/network/iproute2/iproute2.git/": {
+    "code": 200,
+    "final": "https://git.kernel.org/pub/scm/network/iproute2/iproute2.git/"
+  },
+  "https://github.com/AeonDesktop/Project/wiki/Install-Guide": {
+    "code": 200,
+    "final": "https://github.com/AeonDesktop/Project/wiki/Install-Guide"
+  },
+  "https://github.com/BlackArch/blackarch-artwork/tree/master/logo": {
+    "code": 200,
+    "final": "https://github.com/BlackArch/blackarch-artwork/tree/master/logo"
+  },
+  "https://github.com/BlackArch/blackarch/commits/master/": {
+    "code": 200,
+    "final": "https://github.com/BlackArch/blackarch/commits/master/"
+  },
+  "https://github.com/BodhiDev": {
+    "code": 200,
+    "final": "https://github.com/BodhiDev"
+  },
+  "https://github.com/FedoraQt/MediaWriter": {
+    "code": 200,
+    "final": "https://github.com/FedoraQt/MediaWriter"
+  },
+  "https://github.com/FeralInteractive/gamemode": {
+    "code": 200,
+    "final": "https://github.com/FeralInteractive/gamemode"
+  },
+  "https://github.com/KhronosGroup/Vulkan-Tools": {
+    "code": 200,
+    "final": "https://github.com/KhronosGroup/Vulkan-Tools"
+  },
+  "https://github.com/OpenRC/openrc": {
+    "code": 200,
+    "final": "https://github.com/OpenRC/openrc"
+  },
+  "https://github.com/OpenRC/openrc/blob/master/user-guide.md": {
+    "code": 503,
+    "final": "https://github.com/OpenRC/openrc/blob/master/user-guide.md",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://github.com/ValveSoftware/Proton": {
+    "code": 200,
+    "final": "https://github.com/ValveSoftware/Proton"
+  },
+  "https://github.com/ValveSoftware/gamescope": {
+    "code": 200,
+    "final": "https://github.com/ValveSoftware/gamescope"
+  },
+  "https://github.com/ValveSoftware/steam-for-linux": {
+    "code": 200,
+    "final": "https://github.com/ValveSoftware/steam-for-linux"
+  },
+  "https://github.com/alsa-project/alsa-utils": {
+    "code": 200,
+    "final": "https://github.com/alsa-project/alsa-utils"
+  },
+  "https://github.com/arcolinux": {
+    "code": 200,
+    "final": "https://github.com/arcolinux"
+  },
+  "https://github.com/arcolinux/arcolinux-pkgbuild-calamares": {
+    "code": 200,
+    "final": "https://github.com/arcolinux/arcolinux-pkgbuild-calamares"
+  },
+  "https://github.com/borgbackup/borg/blob/1.4-maint/docs/usage/list.rst": {
+    "code": 503,
+    "final": "https://github.com/borgbackup/borg/blob/1.4-maint/docs/usage/list.rst",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://github.com/canonical/snapd": {
+    "code": 200,
+    "final": "https://github.com/canonical/snapd"
+  },
+  "https://github.com/coreutils/coreutils": {
+    "code": 200,
+    "final": "https://github.com/coreutils/coreutils"
+  },
+  "https://github.com/fastfetch-cli/fastfetch": {
+    "code": 200,
+    "final": "https://github.com/fastfetch-cli/fastfetch"
+  },
+  "https://github.com/file/file": {
+    "code": 200,
+    "final": "https://github.com/file/file"
+  },
+  "https://github.com/flightlessmango/MangoHud": {
+    "code": 200,
+    "final": "https://github.com/flightlessmango/MangoHud"
+  },
+  "https://github.com/iputils/iputils": {
+    "code": 200,
+    "final": "https://github.com/iputils/iputils"
+  },
+  "https://github.com/kmod-project/kmod": {
+    "code": 200,
+    "final": "https://github.com/kmod-project/kmod"
+  },
+  "https://github.com/linuxmint/cinnamon": {
+    "code": 200,
+    "final": "https://github.com/linuxmint/cinnamon"
+  },
+  "https://github.com/lm-sensors/lm-sensors": {
+    "code": 200,
+    "final": "https://github.com/lm-sensors/lm-sensors"
+  },
+  "https://github.com/lsof-org/lsof": {
+    "code": 200,
+    "final": "https://github.com/lsof-org/lsof"
+  },
+  "https://github.com/lubuntu-team/manual": {
+    "code": 200,
+    "final": "https://github.com/lubuntu-team/manual"
+  },
+  "https://github.com/lxqt/lxqt/wiki": {
+    "code": 200,
+    "final": "https://github.com/lxqt/lxqt/wiki"
+  },
+  "https://github.com/mvdan/sh": {
+    "code": 200,
+    "final": "https://github.com/mvdan/sh"
+  },
+  "https://github.com/opencontainers/image-spec": {
+    "code": 200,
+    "final": "https://github.com/opencontainers/image-spec"
+  },
+  "https://github.com/pop-os/cosmic-epoch": {
+    "code": 200,
+    "final": "https://github.com/pop-os/cosmic-epoch"
+  },
+  "https://github.com/puppylinux-woof-CE/woof-CE": {
+    "code": 200,
+    "final": "https://github.com/puppylinux-woof-CE/woof-CE"
+  },
+  "https://github.com/restic/restic/tree/master/doc": {
+    "code": 200,
+    "final": "https://github.com/restic/restic/tree/master/doc"
+  },
+  "https://github.com/shadow-maint/shadow": {
+    "code": 200,
+    "final": "https://github.com/shadow-maint/shadow"
+  },
+  "https://github.com/swaywm/sway/blob/master/sway/sway-ipc.7.scd": {
+    "code": 200,
+    "final": "https://github.com/swaywm/sway/blob/master/sway/sway-ipc.7.scd"
+  },
+  "https://github.com/swaywm/sway/wiki": {
+    "code": 200,
+    "final": "https://github.com/swaywm/sway/wiki"
+  },
+  "https://github.com/ublue-os/bazzite/releases": {
+    "code": 200,
+    "final": "https://github.com/ublue-os/bazzite/releases"
+  },
+  "https://gitlab.com/procps-ng/procps": {
+    "code": 200,
+    "final": "https://gitlab.com/procps-ng/procps"
+  },
+  "https://gitlab.com/psmisc/psmisc": {
+    "code": 200,
+    "final": "https://gitlab.com/psmisc/psmisc"
+  },
+  "https://gitlab.freedesktop.org/mesa/demos": {
+    "code": 200,
+    "final": "https://gitlab.freedesktop.org/mesa/demos"
+  },
+  "https://gitlab.freedesktop.org/wayland/wayland-utils": {
+    "code": 200,
+    "final": "https://gitlab.freedesktop.org/wayland/wayland-utils"
+  },
+  "https://gitlab.gnome.org/GNOME/dconf": {
+    "code": 200,
+    "final": "https://gitlab.gnome.org/GNOME/dconf"
+  },
+  "https://greenwoodsoftware.com/less/": {
+    "code": 200,
+    "final": "https://greenwoodsoftware.com/less/"
+  },
+  "https://guide.ubuntu-mate.org/": {
+    "code": 200,
+    "final": "https://guide.ubuntu-mate.org/"
+  },
+  "https://help.getsol.us/docs/user/package-management/basics/": {
+    "code": 200,
+    "final": "https://help.getsol.us/docs/user/package-management/basics/"
+  },
+  "https://help.getsol.us/docs/user/quick-start/installation/": {
+    "code": 200,
+    "final": "https://help.getsol.us/docs/user/quick-start/installation/"
+  },
+  "https://help.gnome.org/gnome-help/": {
+    "code": 200,
+    "final": "https://help.gnome.org/gnome-help/"
+  },
+  "https://help.steampowered.com/en/faqs/view/65B4-2AA3-5F37-4227": {
+    "code": 200,
+    "final": "https://help.steampowered.com/en/faqs/view/65B4-2AA3-5F37-4227"
+  },
+  "https://help.steampowered.com/en/wizard/HelpWithSteam": {
+    "code": 200,
+    "final": "https://help.steampowered.com/en/wizard/HelpWithSteam"
+  },
+  "https://help.zorin.com/docs/getting-started/install-zorin-os/": {
+    "code": 200,
+    "final": "https://help.zorin.com/docs/getting-started/install-zorin-os/"
+  },
+  "https://heroicgameslauncher.com/": {
+    "code": 200,
+    "final": "https://heroicgameslauncher.com/"
+  },
+  "https://hub.docker.com/_/alpine": {
+    "code": 200,
+    "final": "https://hub.docker.com/_/alpine"
+  },
+  "https://hypr.land/": {
+    "code": 200,
+    "final": "https://hypr.land/"
+  },
+  "https://i3wm.org/": {
+    "code": 200,
+    "final": "https://i3wm.org/"
+  },
+  "https://i3wm.org/docs/i3-msg.html": {
+    "code": 200,
+    "final": "https://i3wm.org/docs/i3-msg.html"
+  },
+  "https://i3wm.org/docs/userguide.html": {
+    "code": 200,
+    "final": "https://i3wm.org/docs/userguide.html"
+  },
+  "https://infozip.sourceforge.net/UnZip.html": {
+    "code": 200,
+    "final": "https://infozip.sourceforge.net/UnZip.html"
+  },
+  "https://invent.kde.org/plasma/plasma-workspace": {
+    "code": 200,
+    "final": "https://invent.kde.org/plasma/plasma-workspace"
+  },
+  "https://invisible-island.net/ncurses/man/clear.1.html": {
+    "code": 200,
+    "final": "https://invisible-island.net/ncurses/man/clear.1.html"
+  },
+  "https://invisible-island.net/ncurses/man/tput.1.html": {
+    "code": 200,
+    "final": "https://invisible-island.net/ncurses/man/tput.1.html"
+  },
+  "https://jqlang.org/manual/": {
+    "code": 200,
+    "final": "https://jqlang.org/manual/"
+  },
+  "https://kde.org/plasma-desktop/": {
+    "code": 200,
+    "final": "https://kde.org/plasma-desktop/"
+  },
+  "https://kubuntu.org/": {
+    "code": 200,
+    "final": "https://kubuntu.org/"
+  },
+  "https://kubuntu.org/archives/index.html%3Fp%3D612.html": {
+    "code": 200,
+    "final": "https://kubuntu.org/archives/index.html%3Fp%3D612.html"
+  },
+  "https://kubuntu.org/download/": {
+    "code": 200,
+    "final": "https://kubuntu.org/download/"
+  },
+  "https://kubuntu.org/news/": {
+    "code": 200,
+    "final": "https://kubuntu.org/news/"
+  },
+  "https://libvirt.org/docs.html": {
+    "code": 200,
+    "final": "https://libvirt.org/docs.html"
+  },
+  "https://linuxmint-installation-guide.readthedocs.io/en/latest/": {
+    "code": 200,
+    "final": "https://linuxmint-installation-guide.readthedocs.io/en/latest/"
+  },
+  "https://linuxmint.com/": {
+    "code": 200,
+    "final": "https://linuxmint.com/"
+  },
+  "https://linuxmint.com/download.php": {
+    "code": 200,
+    "final": "https://linuxmint.com/download.php"
+  },
+  "https://linuxtv.org/wiki/index.php/V4l-utils": {
+    "code": 200,
+    "final": "https://linuxtv.org/wiki/index.php/V4l-utils"
+  },
+  "https://lubuntu.me/": {
+    "code": 403,
+    "final": "https://lubuntu.me/",
+    "note": "Der Server zeigt beim automatisierten Abruf eine Browser- oder Zugriffsprüfung."
+  },
+  "https://lubuntu.me/lubuntu-26-10-released/": {
+    "code": 403,
+    "final": "https://lubuntu.me/lubuntu-26-10-released/",
+    "note": "Der Server zeigt beim automatisierten Abruf eine Browser- oder Zugriffsprüfung."
+  },
+  "https://lutris.net/": {
+    "code": 200,
+    "final": "https://lutris.net/"
+  },
+  "https://lxqt-project.org/": {
+    "code": 200,
+    "final": "https://lxqt-project.org/"
+  },
+  "https://man.archlinux.org/man/bash.1.en": {
+    "code": 200,
+    "final": "https://man.archlinux.org/man/bash.1.en"
+  },
+  "https://man.archlinux.org/man/dmidecode.8.en": {
+    "code": 200,
+    "final": "https://man.archlinux.org/man/dmidecode.8.en"
+  },
+  "https://man.archlinux.org/man/hyprctl.1.en": {
+    "code": 200,
+    "final": "https://man.archlinux.org/man/hyprctl.1.en"
+  },
+  "https://man.archlinux.org/man/info.1.en": {
+    "code": 200,
+    "final": "https://man.archlinux.org/man/info.1.en"
+  },
+  "https://man.archlinux.org/man/lshw.1.en": {
+    "code": 200,
+    "final": "https://man.archlinux.org/man/lshw.1.en"
+  },
+  "https://man.archlinux.org/man/pacman.8": {
+    "code": 200,
+    "final": "https://man.archlinux.org/man/pacman.8"
+  },
+  "https://man.archlinux.org/man/wpctl.1.en": {
+    "code": 200,
+    "final": "https://man.archlinux.org/man/wpctl.1.en"
+  },
+  "https://man7.org/linux/man-pages/man1/diff.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/diff.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/dmesg.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/dmesg.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/find.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/find.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/getent.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/getent.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/getfacl.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/getfacl.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/getfattr.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/getfattr.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/grep.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/grep.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/logger.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/logger.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/man.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/man.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/mountpoint.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/mountpoint.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/namei.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/namei.1.html"
+  },
+  "https://man7.org/linux/man-pages/man1/setfacl.1.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
+  },
+  "https://man7.org/linux/man-pages/man2/umask.2.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man2/umask.2.html"
+  },
+  "https://man7.org/linux/man-pages/man7/path_resolution.7.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man7/path_resolution.7.html"
+  },
+  "https://man7.org/linux/man-pages/man7/signal.7.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man7/signal.7.html"
+  },
+  "https://man7.org/linux/man-pages/man8/findmnt.8.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man8/findmnt.8.html"
+  },
+  "https://man7.org/linux/man-pages/man8/ip-route.8.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man8/ip-route.8.html"
+  },
+  "https://man7.org/linux/man-pages/man8/ldconfig.8.html": {
+    "code": 200,
+    "final": "https://man7.org/linux/man-pages/man8/ldconfig.8.html"
+  },
+  "https://manjaro.org/": {
+    "code": 200,
+    "final": "https://manjaro.org/"
+  },
+  "https://manjaro.org/products/download/x86/": {
+    "code": 200,
+    "final": "https://manjaro.org/products/download/x86/"
+  },
+  "https://manpages.debian.org/stable/apt/apt.8.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/apt/apt.8.en.html"
+  },
+  "https://manpages.debian.org/stable/bash/bash.1.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/bash/bash.1.en.html"
+  },
+  "https://manpages.debian.org/stable/coreutils/chmod.1.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/coreutils/chmod.1.en.html"
+  },
+  "https://manpages.debian.org/stable/coreutils/id.1.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/coreutils/id.1.en.html"
+  },
+  "https://manpages.debian.org/stable/coreutils/uname.1.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/coreutils/uname.1.en.html"
+  },
+  "https://manpages.debian.org/stable/diffutils/cmp.1.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/diffutils/cmp.1.en.html"
+  },
+  "https://manpages.debian.org/stable/initramfs-tools-core/lsinitramfs.8.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/initramfs-tools-core/lsinitramfs.8.en.html"
+  },
+  "https://manpages.debian.org/stable/iproute2/ip.8.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/iproute2/ip.8.en.html"
+  },
+  "https://manpages.debian.org/stable/iwd/iwctl.1.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/iwd/iwctl.1.en.html"
+  },
+  "https://manpages.debian.org/stable/libglib2.0-bin/gsettings.1.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/libglib2.0-bin/gsettings.1.en.html"
+  },
+  "https://manpages.debian.org/stable/lsb-release/lsb_release.1.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/lsb-release/lsb_release.1.en.html"
+  },
+  "https://manpages.debian.org/stable/make/make.1.en.html": {
+    "code": 200,
+    "final": "https://manpages.debian.org/trixie/make/make.1.en.html"
+  },
+  "https://manpages.opensuse.org/Tumbleweed/zypper/zypper.8.en.html": {
+    "code": 200,
+    "final": "https://manpages.opensuse.org/Tumbleweed/zypper/zypper.8.en.html"
+  },
+  "https://mate-desktop.org/": {
+    "code": 200,
+    "final": "https://mate-desktop.org/"
+  },
+  "https://mirrors.slackware.com/": {
+    "code": 200,
+    "final": "https://mirrors.slackware.com/"
+  },
+  "https://mirrors.slackware.com/slackware/slackware-iso/slackware64-15.0-iso/": {
+    "code": 200,
+    "final": "https://mirrors.slackware.com/slackware/slackware-iso/slackware64-15.0-iso/"
+  },
+  "https://mirrors.slackware.com/slackware/slackware64-15.0/Slackware-HOWTO": {
+    "code": 200,
+    "final": "https://linux.rz.rub.de/slackware/slackware64-15.0/Slackware-HOWTO"
+  },
+  "https://mirrors.slackware.com/slackware/slackware64-current/ChangeLog.txt": {
+    "code": 200,
+    "final": "https://mirrors.slackware.com/slackware/slackware64-current/ChangeLog.txt"
+  },
+  "https://mj.ucw.cz/sw/pciutils/": {
+    "code": 200,
+    "final": "https://mj.ucw.cz/sw/pciutils/"
+  },
+  "https://mxlinux.org/": {
+    "code": 403,
+    "final": "https://mxlinux.org/",
+    "note": "Der Server zeigt beim automatisierten Abruf eine Browser- oder Zugriffsprüfung."
+  },
+  "https://mxlinux.org/current-release-features/": {
+    "code": 403,
+    "final": "https://mxlinux.org/current-release-features/",
+    "note": "Der Server zeigt beim automatisierten Abruf eine Browser- oder Zugriffsprüfung."
+  },
+  "https://mxlinux.org/download-links/": {
+    "code": 403,
+    "final": "https://mxlinux.org/download-links/",
+    "note": "Der Server zeigt beim automatisierten Abruf eine Browser- oder Zugriffsprüfung."
+  },
+  "https://mxlinux.org/manuals/": {
+    "code": 403,
+    "final": "https://mxlinux.org/manuals/",
+    "note": "Der Server zeigt beim automatisierten Abruf eine Browser- oder Zugriffsprüfung."
+  },
+  "https://neon.kde.org/": {
+    "code": 200,
+    "final": "https://neon.kde.org/"
+  },
+  "https://neon.kde.org/download": {
+    "code": 200,
+    "final": "https://neon.kde.org/download"
+  },
+  "https://neon.kde.org/faq": {
+    "code": 200,
+    "final": "https://neon.kde.org/faq"
+  },
+  "https://networkmanager.dev/docs/api/latest/nmcli.html": {
+    "code": 200,
+    "final": "https://networkmanager.dev/docs/api/latest/nmcli.html"
+  },
+  "https://news.opensuse.org/": {
+    "code": 200,
+    "final": "https://news.opensuse.org/"
+  },
+  "https://news.opensuse.org/2024/05/28/aeon-desktop-brings-new-features-in-rctwo-release/": {
+    "code": 200,
+    "final": "https://news.opensuse.org/2024/05/28/aeon-desktop-brings-new-features-in-rctwo-release/"
+  },
+  "https://news.opensuse.org/2024/07/28/rc-image-released/": {
+    "code": 200,
+    "final": "https://news.opensuse.org/2024/07/28/rc-image-released/"
+  },
+  "https://nixos.org/": {
+    "code": 200,
+    "final": "https://nixos.org/"
+  },
+  "https://nixos.org/blog/announcements/2026/nixos-2605/": {
+    "code": 200,
+    "final": "https://nixos.org/blog/announcements/2026/nixos-2605/"
+  },
+  "https://nixos.org/download/": {
+    "code": 200,
+    "final": "https://nixos.org/download/"
+  },
+  "https://nixos.org/manual/nix/stable/command-ref/new-cli/nix3-profile": {
+    "code": 200,
+    "final": "https://nix.dev/manual/nix/2.34/command-ref/new-cli/nix3-profile"
+  },
+  "https://nixos.org/manual/nixos/stable/": {
+    "code": 200,
+    "final": "https://nixos.org/manual/nixos/stable/"
+  },
+  "https://nobaraproject.org/": {
+    "code": 200,
+    "final": "https://nobaraproject.org/"
+  },
+  "https://nobaraproject.org/download.html": {
+    "code": 200,
+    "final": "https://nobaraproject.org/download.html"
+  },
+  "https://nodejs.org/api/cli.html#-c---check": {
+    "code": 200,
+    "final": "https://nodejs.org/api/cli.html#-c---check"
+  },
+  "https://openbox.org/": {
+    "code": 200,
+    "final": "https://openbox.org/"
+  },
+  "https://opensource.org/osd": {
+    "code": 200,
+    "final": "https://opensource.org/osd"
+  },
+  "https://openzfs.github.io/openzfs-docs/man/master/8/zfs-list.8.html": {
+    "code": 200,
+    "final": "https://openzfs.github.io/openzfs-docs/man/master/8/zfs-list.8.html"
+  },
+  "https://packages.debian.org/stable/steam-installer": {
+    "code": 200,
+    "final": "https://packages.debian.org/stable/steam-installer"
+  },
+  "https://packages.ubuntu.com/search?keywords=steam-installer": {
+    "code": 0,
+    "note": "Der automatische Abruf ist in dieser Umgebung fehlgeschlagen."
+  },
+  "https://parrotsec.org/": {
+    "code": 200,
+    "final": "https://parrotsec.org/"
+  },
+  "https://parrotsec.org/blog/": {
+    "code": 200,
+    "final": "https://parrotsec.org/blog/"
+  },
+  "https://parrotsec.org/docs/installation/installation-parrot/": {
+    "code": 200,
+    "final": "https://parrotsec.org/docs/installation/installation-parrot/"
+  },
+  "https://parrotsec.org/download/": {
+    "code": 200,
+    "final": "https://parrotsec.org/download/"
+  },
+  "https://partner.steamgames.com/doc/steamdeck/proton": {
+    "code": 200,
+    "final": "https://partner.steamgames.com/doc/steamhardware/proton"
+  },
+  "https://pip.pypa.io/en/stable/cli/pip_list/": {
+    "code": 200,
+    "final": "https://pip.pypa.io/en/stable/cli/pip_list/"
+  },
+  "https://pip.pypa.io/en/stable/cli/pip_show/": {
+    "code": 200,
+    "final": "https://pip.pypa.io/en/stable/cli/pip_show/"
+  },
+  "https://pkg.go.dev/cmd/go#hdr-Test_packages": {
+    "code": 200,
+    "final": "https://pkg.go.dev/cmd/go#hdr-Test_packages"
+  },
+  "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html": {
+    "code": 200,
+    "final": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html"
+  },
+  "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/awk.html": {
+    "code": 200,
+    "final": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/awk.html"
+  },
+  "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/command.html": {
+    "code": 200,
+    "final": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/command.html"
+  },
+  "https://puppylinux-woof-ce.github.io/": {
+    "code": 200,
+    "final": "https://puppylinux-woof-ce.github.io/"
+  },
+  "https://puppylinux-woof-ce.github.io/download.html": {
+    "code": 200,
+    "final": "https://puppylinux-woof-ce.github.io/download.html"
+  },
+  "https://puppylinux-woof-ce.github.io/install.html": {
+    "code": 200,
+    "final": "https://puppylinux-woof-ce.github.io/install.html"
+  },
+  "https://releases.ubuntu.com/26.04/": {
+    "code": 200,
+    "final": "https://releases.ubuntu.com/26.04/"
+  },
+  "https://rockylinux.org/": {
+    "code": 200,
+    "final": "https://rockylinux.org/"
+  },
+  "https://rockylinux.org/download": {
+    "code": 200,
+    "final": "https://rockylinux.org/download"
+  },
+  "https://rockylinux.org/news": {
+    "code": 200,
+    "final": "https://rockylinux.org/news"
+  },
+  "https://rufus.ie/": {
+    "code": 200,
+    "final": "https://rufus.ie/"
+  },
+  "https://smxi.org/docs/inxi.htm": {
+    "code": 200,
+    "final": "https://smxi.org/docs/inxi.htm"
+  },
+  "https://software.opensuse.org/package/steam": {
+    "code": 403,
+    "final": "https://software.opensuse.org/package/steam",
+    "note": "Automatischer Abruf endete mit HTTP 403."
+  },
+  "https://sourceforge.net/projects/net-tools/": {
+    "code": 200,
+    "final": "https://sourceforge.net/projects/net-tools/"
+  },
+  "https://sourceware.org/binutils/docs/binutils/readelf.html": {
+    "code": 200,
+    "final": "https://sourceware.org/binutils/docs/binutils/readelf.html"
+  },
+  "https://sourceware.org/glibc/manual/": {
+    "code": 200,
+    "final": "https://sourceware.org/glibc/manual/"
+  },
+  "https://store.steampowered.com/steamos": {
+    "code": 200,
+    "final": "https://store.steampowered.com/steamos"
+  },
+  "https://store.steampowered.com/steamos/download/?ver=steamdeck": {
+    "code": 200,
+    "final": "https://store.steampowered.com/steamos/download/?ver=steamdeck"
+  },
+  "https://strace.io/": {
+    "code": 200,
+    "final": "https://strace.io/"
+  },
+  "https://swaywm.org/": {
+    "code": 200,
+    "final": "https://swaywm.org/"
+  },
+  "https://sysstat.github.io/": {
+    "code": 200,
+    "final": "https://sysstat.github.io/"
+  },
+  "https://system76.com/cosmic/": {
+    "code": 200,
+    "final": "https://system76.com/cosmic"
+  },
+  "https://system76.com/download-pop/": {
+    "code": 200,
+    "final": "https://system76.com/download-pop/"
+  },
+  "https://system76.com/pop/": {
+    "code": 200,
+    "final": "https://system76.com/pop"
+  },
+  "https://system76.com/support/install-pop/": {
+    "code": 200,
+    "final": "https://system76.com/support/install-pop/"
+  },
+  "https://tails.net/": {
+    "code": 200,
+    "final": "https://tails.net/"
+  },
+  "https://tails.net/doc/": {
+    "code": 200,
+    "final": "https://tails.net/doc/"
+  },
+  "https://tails.net/install/": {
+    "code": 200,
+    "final": "https://tails.net/install/"
+  },
+  "https://tails.net/news/": {
+    "code": 200,
+    "final": "https://tails.net/news/"
+  },
+  "https://ubuntu-mate.org/": {
+    "code": 200,
+    "final": "https://ubuntu-mate.org/"
+  },
+  "https://ubuntu-mate.org/blog/": {
+    "code": 200,
+    "final": "https://ubuntu-mate.org/blog/"
+  },
+  "https://ubuntu-mate.org/download/": {
+    "code": 200,
+    "final": "https://ubuntu-mate.org/download/"
+  },
+  "https://ubuntu.com/": {
+    "code": 503,
+    "final": "https://ubuntu.com/",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/": {
+    "code": 200,
+    "final": "https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/"
+  },
+  "https://ubuntu.com/download/desktop": {
+    "code": 200,
+    "final": "https://ubuntu.com/download/desktop"
+  },
+  "https://ubuntu.com/server/docs/nvidia-drivers-installation": {
+    "code": 503,
+    "final": "https://ubuntu.com/server/docs/nvidia-drivers-installation",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://ubuntubudgie.org/": {
+    "code": 200,
+    "final": "https://ubuntubudgie.org/"
+  },
+  "https://ubuntubudgie.org/blog/": {
+    "code": 200,
+    "final": "https://ubuntubudgie.org/blog/"
+  },
+  "https://ubuntubudgie.org/documentation/": {
+    "code": 200,
+    "final": "https://ubuntubudgie.org/documentation/"
+  },
+  "https://ubuntubudgie.org/downloads/": {
+    "code": 200,
+    "final": "https://ubuntubudgie.org/downloads/"
+  },
+  "https://ubuntustudio.org/": {
+    "code": 200,
+    "final": "https://ubuntustudio.org/"
+  },
+  "https://ubuntustudio.org/download/": {
+    "code": 200,
+    "final": "https://ubuntustudio.org/download/"
+  },
+  "https://ubuntustudio.org/help/": {
+    "code": 200,
+    "final": "https://ubuntustudio.org/help/"
+  },
+  "https://ubuntustudio.org/news/": {
+    "code": 200,
+    "final": "https://ubuntustudio.org/news/"
+  },
+  "https://upower.freedesktop.org/": {
+    "code": 200,
+    "final": "https://upower.freedesktop.org/"
+  },
+  "https://userbase.kde.org/KDEConnect": {
+    "code": 200,
+    "final": "https://userbase.kde.org/KDEConnect"
+  },
+  "https://userbase.kde.org/Plasma": {
+    "code": 200,
+    "final": "https://userbase.kde.org/Plasma"
+  },
+  "https://voidlinux.org/": {
+    "code": 200,
+    "final": "https://voidlinux.org/"
+  },
+  "https://voidlinux.org/download/": {
+    "code": 200,
+    "final": "https://voidlinux.org/download/"
+  },
+  "https://voidlinux.org/news/": {
+    "code": 200,
+    "final": "https://voidlinux.org/news/"
+  },
+  "https://w1.fi/wpa_supplicant/": {
+    "code": 200,
+    "final": "https://w1.fi/wpa_supplicant/"
+  },
+  "https://wiki.almalinux.org/": {
+    "code": 200,
+    "final": "https://wiki.almalinux.org/"
+  },
+  "https://wiki.archlinux.org/title/Arch_Linux": {
+    "code": 200,
+    "final": "https://wiki.archlinux.org/title/Arch_Linux"
+  },
+  "https://wiki.archlinux.org/title/Cinnamon": {
+    "code": 200,
+    "final": "https://wiki.archlinux.org/title/Cinnamon"
+  },
+  "https://wiki.archlinux.org/title/GRUB": {
+    "code": 200,
+    "final": "https://wiki.archlinux.org/title/GRUB"
+  },
+  "https://wiki.archlinux.org/title/General_troubleshooting": {
+    "code": 200,
+    "final": "https://wiki.archlinux.org/title/General_troubleshooting"
+  },
+  "https://wiki.archlinux.org/title/Installation_guide": {
+    "code": 200,
+    "final": "https://wiki.archlinux.org/title/Installation_guide"
+  },
+  "https://wiki.archlinux.org/title/Openbox": {
+    "code": 200,
+    "final": "https://wiki.archlinux.org/title/Openbox"
+  },
+  "https://wiki.archlinux.org/title/Pacman": {
+    "code": 200,
+    "final": "https://wiki.archlinux.org/title/Pacman"
+  },
+  "https://wiki.archlinux.org/title/Steam": {
+    "code": 200,
+    "final": "https://wiki.archlinux.org/title/Steam"
+  },
+  "https://wiki.artixlinux.org/Main/Installation": {
+    "code": 503,
+    "final": "https://wiki.artixlinux.org/Main/Installation",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://wiki.cachyos.org/installation/installation_on_root/": {
+    "code": 200,
+    "final": "https://wiki.cachyos.org/installation/installation_on_root/"
+  },
+  "https://wiki.garudalinux.org/en/installation/": {
+    "code": 200,
+    "final": "https://wiki.garudalinux.org/en/installation/"
+  },
+  "https://wiki.gentoo.org/wiki/Handbook:Main_Page": {
+    "code": 200,
+    "final": "https://wiki.gentoo.org/wiki/Handbook:Main_Page"
+  },
+  "https://wiki.gentoo.org/wiki/Portage": {
+    "code": 200,
+    "final": "https://wiki.gentoo.org/wiki/Portage"
+  },
+  "https://wiki.gentoo.org/wiki/Steam": {
+    "code": 200,
+    "final": "https://wiki.gentoo.org/wiki/Steam"
+  },
+  "https://wiki.hypr.land/": {
+    "code": 200,
+    "final": "https://wiki.hypr.land/"
+  },
+  "https://wiki.manjaro.org/": {
+    "code": 200,
+    "final": "https://wiki.manjaro.org/index.php?title=Main_Page"
+  },
+  "https://wiki.mate-desktop.org/": {
+    "code": 200,
+    "final": "https://wiki.mate-desktop.org/"
+  },
+  "https://wiki.nixos.org/wiki/Steam": {
+    "code": 200,
+    "final": "https://wiki.nixos.org/wiki/Steam"
+  },
+  "https://wiki.nobaraproject.org/": {
+    "code": 200,
+    "final": "https://wiki.nobaraproject.org/"
+  },
+  "https://wireless.docs.kernel.org/en/latest/en/users/documentation/iw.html": {
+    "code": 200,
+    "final": "https://wireless.docs.kernel.org/en/latest/en/users/documentation/iw.html"
+  },
+  "https://www.blackarch.org/blackarch-install.html": {
+    "code": 200,
+    "final": "https://www.blackarch.org/blackarch-install.html"
+  },
+  "https://www.blackarch.org/downloads.html": {
+    "code": 200,
+    "final": "https://www.blackarch.org/downloads.html"
+  },
+  "https://www.bodhilinux.com/": {
+    "code": 200,
+    "final": "https://www.bodhilinux.com/"
+  },
+  "https://www.bodhilinux.com/download/": {
+    "code": 200,
+    "final": "https://www.bodhilinux.com/download/"
+  },
+  "https://www.bodhilinux.com/w/installation-instructions/": {
+    "code": 200,
+    "final": "https://www.bodhilinux.com/w/installation-instructions/"
+  },
+  "https://www.darwinsys.com/file/": {
+    "code": 502,
+    "final": "https://www.darwinsys.com/file/",
+    "note": "Automatischer Abruf endete mit HTTP 502."
+  },
+  "https://www.debian.org/": {
+    "code": 200,
+    "final": "https://www.debian.org/"
+  },
+  "https://www.debian.org/distrib/": {
+    "code": 200,
+    "final": "https://www.debian.org/distrib/"
+  },
+  "https://www.debian.org/doc/manuals/debian-reference/": {
+    "code": 200,
+    "final": "https://www.debian.org/doc/manuals/debian-reference/"
+  },
+  "https://www.debian.org/releases/": {
+    "code": 200,
+    "final": "https://www.debian.org/releases/"
+  },
+  "https://www.debian.org/releases/stable/installmanual": {
+    "code": 200,
+    "final": "https://www.debian.org/releases/stable/installmanual"
+  },
+  "https://www.deepin.org/en/deepin-25-installation/": {
+    "code": 200,
+    "final": "https://www.deepin.org/en/deepin-25-installation/"
+  },
+  "https://www.deepin.org/en/download/": {
+    "code": 200,
+    "final": "https://www.deepin.org/en/download/"
+  },
+  "https://www.deepin.org/index/en": {
+    "code": 200,
+    "final": "https://www.deepin.org/index/en"
+  },
+  "https://www.freedesktop.org/software/systemd/man/latest/": {
+    "code": 200,
+    "final": "https://www.freedesktop.org/software/systemd/man/latest/"
+  },
+  "https://www.freedesktop.org/software/systemd/man/latest/journalctl.html": {
+    "code": 200,
+    "final": "https://www.freedesktop.org/software/systemd/man/latest/journalctl.html"
+  },
+  "https://www.freedesktop.org/software/systemd/man/latest/loginctl.html": {
+    "code": 200,
+    "final": "https://www.freedesktop.org/software/systemd/man/latest/loginctl.html"
+  },
+  "https://www.freedesktop.org/software/systemd/man/latest/os-release.html": {
+    "code": 200,
+    "final": "https://www.freedesktop.org/software/systemd/man/latest/os-release.html"
+  },
+  "https://www.freedesktop.org/software/systemd/man/latest/resolvectl.html": {
+    "code": 200,
+    "final": "https://www.freedesktop.org/software/systemd/man/latest/resolvectl.html"
+  },
+  "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html": {
+    "code": 200,
+    "final": "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html"
+  },
+  "https://www.freedesktop.org/software/systemd/man/latest/systemd-analyze.html": {
+    "code": 200,
+    "final": "https://www.freedesktop.org/software/systemd/man/latest/systemd-analyze.html"
+  },
+  "https://www.freedesktop.org/software/systemd/man/latest/systemd-delta.html": {
+    "code": 200,
+    "final": "https://www.freedesktop.org/software/systemd/man/latest/systemd-delta.html"
+  },
+  "https://www.freedesktop.org/software/systemd/man/latest/systemd-escape.html": {
+    "code": 200,
+    "final": "https://www.freedesktop.org/software/systemd/man/latest/systemd-escape.html"
+  },
+  "https://www.freedesktop.org/software/systemd/man/latest/udevadm.html": {
+    "code": 200,
+    "final": "https://www.freedesktop.org/software/systemd/man/latest/udevadm.html"
+  },
+  "https://www.freedesktop.org/wiki/Software/xdg-user-dirs/": {
+    "code": 200,
+    "final": "https://wiki.freedesktop.org/Software/xdg-user-dirs/"
+  },
+  "https://www.freedesktop.org/wiki/Software/xdg-utils/": {
+    "code": 200,
+    "final": "https://wiki.freedesktop.org/Software/xdg-utils/"
+  },
+  "https://www.gentoo.org/": {
+    "code": 200,
+    "final": "https://www.gentoo.org/"
+  },
+  "https://www.gentoo.org/downloads/": {
+    "code": 200,
+    "final": "https://www.gentoo.org/downloads/"
+  },
+  "https://www.gentoo.org/news/": {
+    "code": 200,
+    "final": "https://www.gentoo.org/news/"
+  },
+  "https://www.gnome.org/": {
+    "code": 200,
+    "final": "https://www.gnome.org/"
+  },
+  "https://www.gnu.org/software/bash/manual/html_node/": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/bash/manual/html_node/",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/comm-invocation.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/comm-invocation.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/cut-invocation.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/cut-invocation.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/df-invocation.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/df-invocation.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/env-invocation.html": {
+    "code": 0,
+    "note": "Der automatische Abruf ist in dieser Umgebung fehlgeschlagen."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/mktemp-invocation.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/mktemp-invocation.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/readlink-invocation.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/readlink-invocation.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/sha2-utilities.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/sha2-utilities.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/sort-invocation.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/sort-invocation.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/tail-invocation.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/tail-invocation.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/tee-invocation.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/tee-invocation.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/coreutils/manual/html_node/timeout-invocation.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/timeout-invocation.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/diffutils/manual/": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/diffutils/manual/",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/findutils/manual/html_mono/find.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/findutils/manual/html_mono/find.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/gzip/manual/gzip.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/gzip/manual/gzip.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/sed/manual/sed.html": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/sed/manual/sed.html",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.gnu.org/software/tar/manual/": {
+    "code": 503,
+    "final": "https://www.gnu.org/software/tar/manual/",
+    "note": "Automatischer Abruf endete mit HTTP 503."
+  },
+  "https://www.kali.org/": {
+    "code": 200,
+    "final": "https://www.kali.org/"
+  },
+  "https://www.kali.org/blog/": {
+    "code": 200,
+    "final": "https://www.kali.org/blog/"
+  },
+  "https://www.kali.org/docs/installation/hard-disk-install/": {
+    "code": 200,
+    "final": "https://www.kali.org/docs/installation/hard-disk-install/"
+  },
+  "https://www.kali.org/get-kali/": {
+    "code": 200,
+    "final": "https://www.kali.org/get-kali/"
+  },
+  "https://www.kernel.org/": {
+    "code": 200,
+    "final": "https://www.kernel.org/"
+  },
+  "https://www.kernel.org/doc/html/latest/admin-guide/xfs.html": {
+    "code": 200,
+    "final": "https://www.kernel.org/doc/html/latest/admin-guide/xfs.html"
+  },
+  "https://www.kernel.org/pub/linux/utils/util-linux/": {
+    "code": 200,
+    "final": "https://www.kernel.org/pub/linux/utils/util-linux/"
+  },
+  "https://www.khronos.org/vulkan/": {
+    "code": 200,
+    "final": "https://www.vulkan.org/"
+  },
+  "https://www.linuxliteos.com/": {
+    "code": 200,
+    "final": "https://www.linuxliteos.com/"
+  },
+  "https://www.linuxliteos.com/download.php": {
+    "code": 200,
+    "final": "https://www.linuxliteos.com/download.php"
+  },
+  "https://www.linuxliteos.com/manual/": {
+    "code": 200,
+    "final": "https://www.linuxliteos.com/manual/"
+  },
+  "https://www.linuxmint.com/download_all.php": {
+    "code": 200,
+    "final": "https://www.linuxmint.com/download_all.php"
+  },
+  "https://www.oracle.com/linux/": {
+    "code": 200,
+    "final": "https://www.oracle.com/linux/"
+  },
+  "https://www.php.net/manual/en/features.commandline.options.php": {
+    "code": 200,
+    "final": "https://www.php.net/manual/en/features.commandline.options.php"
+  },
+  "https://www.protondb.com/": {
+    "code": 200,
+    "final": "https://www.protondb.com/"
+  },
+  "https://www.qemu.org/docs/master/system/index.html": {
+    "code": 200,
+    "final": "https://www.qemu.org/docs/master/system/index.html"
+  },
+  "https://www.qubes-os.org/": {
+    "code": 200,
+    "final": "https://www.qubes-os.org/"
+  },
+  "https://www.qubes-os.org/downloads/": {
+    "code": 200,
+    "final": "https://www.qubes-os.org/downloads/"
+  },
+  "https://www.qubes-os.org/news/": {
+    "code": 200,
+    "final": "https://www.qubes-os.org/news/"
+  },
+  "https://www.raspberrypi.com/documentation/computers/getting-started.html": {
+    "code": 200,
+    "final": "https://www.raspberrypi.com/documentation/computers/getting-started.html"
+  },
+  "https://www.raspberrypi.com/software/": {
+    "code": 200,
+    "final": "https://www.raspberrypi.com/software/"
+  },
+  "https://www.raspberrypi.com/software/operating-systems/": {
+    "code": 200,
+    "final": "https://www.raspberrypi.com/software/operating-systems/"
+  },
+  "https://www.raspberrypi.com/trademark-rules/": {
+    "code": 200,
+    "final": "https://www.raspberrypi.com/trademark-rules/"
+  },
+  "https://www.redhat.com/en/about/trademark-guidelines-and-policies": {
+    "code": 200,
+    "final": "https://www.redhat.com/en/about/trademark-guidelines-and-policies"
+  },
+  "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux": {
+    "code": 200,
+    "final": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
+  },
+  "https://www.shellcheck.net/wiki/": {
+    "code": 200,
+    "final": "https://www.shellcheck.net/wiki/"
+  },
+  "https://www.smartmontools.org/": {
+    "code": 200,
+    "final": "https://www.smartmontools.org/"
+  },
+  "https://www.steamdeck.com/de/verified": {
+    "code": 200,
+    "final": "https://www.steamdeck.com/de/verified"
+  },
+  "https://www.sudo.ws/docs/man/sudo.man/": {
+    "code": 200,
+    "final": "https://www.sudo.ws/docs/man/sudo.man/"
+  },
+  "https://www.ventoy.net/en/doc_start.html": {
+    "code": 200,
+    "final": "https://www.ventoy.net/en/doc_start.html"
+  },
+  "https://www.winehq.org/": {
+    "code": 403,
+    "final": "https://www.winehq.org/",
+    "note": "Der Server zeigt beim automatisierten Abruf eine Browser- oder Zugriffsprüfung."
+  },
+  "https://www.winehq.org/documentation": {
+    "code": 403,
+    "final": "https://www.winehq.org/documentation",
+    "note": "Der Server zeigt beim automatisierten Abruf eine Browser- oder Zugriffsprüfung."
+  },
+  "https://www.x.org/releases/current/doc/man/man1/xrandr.1.xhtml": {
+    "code": 200,
+    "final": "https://xorg.freedesktop.org/archive/current/doc/man/man1/xrandr.1.xhtml"
+  },
+  "https://www.xfce.org/": {
+    "code": 200,
+    "final": "https://www.xfce.org/"
+  },
+  "https://xorg.freedesktop.org/archive/current/doc/man/man1/xrandr.1.xhtml": {
+    "code": 200,
+    "final": "https://xorg.freedesktop.org/archive/current/doc/man/man1/xrandr.1.xhtml"
+  },
+  "https://xubuntu.org/": {
+    "code": 200,
+    "final": "https://xubuntu.org/"
+  },
+  "https://xubuntu.org/download/": {
+    "code": 200,
+    "final": "https://xubuntu.org/download/"
+  },
+  "https://xubuntu.org/news/": {
+    "code": 200,
+    "final": "https://xubuntu.org/news/"
+  },
+  "https://yum.oracle.com/oracle-linux-isos.html": {
+    "code": 200,
+    "final": "https://yum.oracle.com/oracle-linux-isos.html"
+  },
+  "https://zorin.com/os/": {
+    "code": 200,
+    "final": "https://zorin.com/os/"
+  },
+  "https://zorin.com/os/download/": {
+    "code": 200,
+    "final": "https://zorin.com/os/download/"
+  }
+}

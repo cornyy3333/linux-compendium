@@ -1,0 +1,43 @@
+export type Difficulty = 'Einsteiger' | 'Fortgeschritten' | 'Experte';
+export type DistroFamily = 'Debian' | 'Arch' | 'Fedora' | 'SUSE' | 'Andere';
+
+export interface Distro {
+  id: string;
+  name: string;
+  tagline: string;
+  color: string;
+  family: DistroFamily;
+  parent?: string;
+  specialty?: string;
+  status: 'Aktiv' | 'Eingestellt';
+  statusUrl: string;
+  history: string;
+  maintainer: string;
+  base: string;
+  manager: string;
+  packageProfile: string;
+  desktop: string;
+  difficulty: Difficulty;
+  requirements: string;
+  release: string;
+  rolling: boolean;
+  arch: string;
+  filesystem: string;
+  init: string;
+  advantages: string[];
+  limitations: string[];
+  useCases: string[];
+  gaming: string;
+  hardware: string;
+  installEffort: string;
+  stability: string;
+  usability: string;
+  customization: string;
+  community: string;
+  site: string;
+  download: string;
+  docs: string;
+  install: { title: string; body: string; command?: string; caution?: string }[];
+  commands: { code: string; info: string }[];
+  issues: { title: string; body: string }[];
+}
