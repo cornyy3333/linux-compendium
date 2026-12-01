@@ -2,6 +2,8 @@
 
 Interaktives Linux-Handbuch mit 50 Distributionsprofilen, einer Befehlsbibliothek, Installationsanleitungen und Übungen. Die Website läuft statisch. Suche, Terminal und Lernfortschritt funktionieren im Browser.
 
+[Website öffnen](https://cornyy3333.github.io/linux-compendium/)
+
 ## Funktionen
 
 | Bereich | Was du dort tun kannst |

@@ -48,9 +48,10 @@ function Site() {
   useEffect(() => {
     setMenu(false);
     setSearch(false);
-    const entry = navEntries.find(item => item.path === pathname);
-    if (entry && !(pathname === '/befehle' && new URLSearchParams(window.location.search).has('befehl')) && pathname !== '/sammlung') visit({ title: entry.title, path: entry.path });
-    if (entry) document.title = pathname === '/' ? 'Linux Compendium' : entry.title + ' · Linux Compendium';
+    const path = pathname.replace(/\/+$/, '') || '/';
+    const entry = navEntries.find(item => item.path === path);
+    if (entry && !(path === '/befehle' && new URLSearchParams(window.location.search).has('befehl')) && path !== '/sammlung') visit({ title: entry.title, path: entry.path });
+    if (entry) document.title = path === '/' ? 'Linux Compendium' : entry.title + ' · Linux Compendium';
     if (!hash) window.scrollTo(0, 0);
     else {
       let anchor = hash.slice(1);
